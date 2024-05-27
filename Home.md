@@ -17,6 +17,7 @@ Name                                         | Attribute | Template | Notes
 [`Currency`](Currency)                       | -         | yes      | `[DataType(DataType.Currency)]`
 [`CzechBankAccount`](CzechBankAccount)       | yes       | -        |
 [`Date`](Date)                               | -         | yes      | `[DataType(DataType.Date)]`
+[`DateOffset`](DateOffset)                   | yes       | -        |
 [`DateTime`](DateTime)                       | -         | yes      |
 [`Decimal`](Decimal)                         | -         | yes      |
 [`EmailAddress`](EmailAddress)               | -         | yes      | `[DataType(DataType.EmailAddress)]`
