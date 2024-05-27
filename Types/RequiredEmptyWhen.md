@@ -1,5 +1,3 @@
-# RequiredEmptyWhen 
-
 Complements the `RequiredWhen` attribute. Forces property to have empty value when other property has specific value.
 
 ## Attribute

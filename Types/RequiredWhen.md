@@ -1,5 +1,3 @@
-# RequiredWhen 
-
 Makes property required when some other property has specific value.
 
 ## Attribute

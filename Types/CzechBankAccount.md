@@ -1,5 +1,3 @@
-# CzechBankAccount 
-
 Validates if given string is valid Czech bank account number. Expects value to be in form `prefix-number/bankcode`, where the `prefix-` part is optional.
 
 ## Attribute

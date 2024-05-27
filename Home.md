@@ -1,5 +1,3 @@
-# Home
-
 **Altairis Validation Toolkit** is set of attributes and editor templates for dynamically validating and generating input models for ASP.NET Razor Pages and ASP.NET MVC Core.
 
 ## About the editor templates

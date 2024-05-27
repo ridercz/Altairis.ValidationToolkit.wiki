@@ -1,5 +1,3 @@
-# YearOffset 
-
 Validates if given year (expressed as `int`) falls within defined offset from current year. Useful for validating birthdates etc.
 
 ## Attribute

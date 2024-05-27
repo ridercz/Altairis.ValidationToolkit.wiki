@@ -1,5 +1,3 @@
-# RodneCislo 
-
 Validates if a given string is valid rodné číslo ("birth number" the personal identifier of a physical person used in Czech republic). The validation algorithm is derived from § 13 of the Czech law no. 133/2000.
 
 ## Attribute

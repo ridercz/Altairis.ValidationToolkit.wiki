@@ -1,5 +1,3 @@
-# GreaterThan 
-
 Validates if given value is greater than value of some other property.
 
 ## Attribute 
