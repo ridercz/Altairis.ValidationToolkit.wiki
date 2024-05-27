@@ -42,7 +42,7 @@ Name                                         | Attribute | Template | Notes
 [`Select`](Select)                           | yes       | yes      |
 [`Single`](Single)                           | -         | yes      |
 [`Slider`](Slider)                           | yes       | yes      |
-[`String`](String)                           | yes       | yes      |
+[`String`](String)                           | -         | yes      |
 [`Text`](Text)                               | -         | yes      |
 [`Time`](Time)                               | -         | yes      | `[DataType(DataType.Time)]`
 [`UInt16`](UInt16)                           | -         | yes      |
