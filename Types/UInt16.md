@@ -1,1 +1,3 @@
-# UInt16 
+## Template result
+
+    <input type="number" step="any" />

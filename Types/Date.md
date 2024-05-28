@@ -1,1 +1,3 @@
-# Date 
+## Template result
+
+    <input type="date" />

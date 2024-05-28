@@ -4,7 +4,7 @@ Validates if a given string is valid rodné číslo ("birth number" the personal
 
     [RodneCislo]
 
-## Template output
+## Template result
 
     <input type="text" class="rodne-cislo" />
 

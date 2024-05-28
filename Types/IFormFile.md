@@ -1,1 +1,3 @@
-# IFormFile 
+## Template result
+
+    <input type="file" />

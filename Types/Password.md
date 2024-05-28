@@ -1,1 +1,3 @@
-# Password 
+## Template result
+
+    <input type="password" />

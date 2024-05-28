@@ -1,1 +1,3 @@
-# String 
+## Template result
+
+    <input type="text" />

@@ -1,1 +1,13 @@
-# Boolean 
+## Template result
+
+For `Boolean`:
+
+    <input type="checkbox">
+
+For `Nullable<Boolean>`
+
+    <select>
+        <option value="">Not set</option>
+        <option value="true">True</option>
+        <option value="false">False</option>
+    </select>

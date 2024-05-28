@@ -1,1 +1,3 @@
-# PhoneNumber 
+## Template result
+
+    <input type="tel" />

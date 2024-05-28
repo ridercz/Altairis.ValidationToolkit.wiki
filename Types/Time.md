@@ -1,1 +1,3 @@
-# Time 
+## Template result
+
+    <input type="time" />
