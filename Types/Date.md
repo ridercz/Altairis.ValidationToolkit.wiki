@@ -1,3 +1,5 @@
 ## Template result
 
-    <input type="date" />
+```html
+<input type="date" />
+```

@@ -1,3 +1,5 @@
 ## Template result
 
-    <input type="url" />
+```html
+<input type="url" />
+```

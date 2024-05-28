@@ -2,8 +2,12 @@ Validates if given string is a valid HTML color in the `#RRGGBB` syntax.
 
 ## Attribute
 
-    [Color]
+```c#
+[Color]
+```
 
 ## Template result
 
-    <input type="color" />
+```html
+<input type="color" />
+```

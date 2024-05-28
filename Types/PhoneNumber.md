@@ -1,3 +1,5 @@
 ## Template result
 
-    <input type="tel" />
+```html
+<input type="tel" />
+```

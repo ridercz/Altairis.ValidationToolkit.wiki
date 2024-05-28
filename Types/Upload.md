@@ -1,3 +1,5 @@
 ## Template result
 
-    <input type="file" />
+```html
+<input type="file" />
+```

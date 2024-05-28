@@ -1,3 +1,5 @@
 ## Template result
 
-    <input type="datetime-local" />
+```html
+<input type="datetime-local" />
+```

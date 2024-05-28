@@ -2,12 +2,16 @@
 
 For `Boolean`:
 
-    <input type="checkbox">
+```html
+<input type="checkbox">
+```
 
 For `Nullable<Boolean>`
 
-    <select>
-        <option value="">Not set</option>
-        <option value="true">True</option>
-        <option value="false">False</option>
-    </select>
+```html
+<select>
+    <option value="">Not set</option>
+    <option value="true">True</option>
+    <option value="false">False</option>
+</select>
+```

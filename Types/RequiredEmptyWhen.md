@@ -2,8 +2,10 @@ Complements the `RequiredWhen` attribute. Forces property to have empty value wh
 
 ## Attribute
 
-    [RequiredEmptyWhen("OtherProperty", "value")]                         // property is required to be empty when OtherProperty == "value".
-    [RequiredEmptyWhen("OtherProperty", "value", NegateCondition = true)] // property is required to be empty when OtherProperty != "value"
+```c#
+[RequiredEmptyWhen("OtherProperty", "value")]                         // property is required to be empty when OtherProperty == "value"
+[RequiredEmptyWhen("OtherProperty", "value", NegateCondition = true)] // property is required to be empty when OtherProperty != "value"
+```
 
 ## Notes
 

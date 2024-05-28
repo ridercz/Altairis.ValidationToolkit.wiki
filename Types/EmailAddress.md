@@ -1,3 +1,5 @@
 ## Template result
 
-    <input type="email" />
+```html
+<input type="email" />
+```

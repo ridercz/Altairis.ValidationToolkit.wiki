@@ -2,8 +2,10 @@ Makes property required when some other property has specific value.
 
 ## Attribute
 
-    [RequiredWhen("OtherProperty", "value")]                         // property is required when OtherProperty == "value".
-    [RequiredWhen("OtherProperty", "value", NegateCondition = true)] // property is required when OtherProperty != "value"
+```c#
+[RequiredWhen("OtherProperty", "value")]                         // property is required when OtherProperty == "value"
+[RequiredWhen("OtherProperty", "value", NegateCondition = true)] // property is required when OtherProperty != "value"
+```
 
 ## Notes
 

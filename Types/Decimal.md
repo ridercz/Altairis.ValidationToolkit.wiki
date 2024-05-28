@@ -1,3 +1,5 @@
 ## Template result
 
-    <input type="number" step="any" />
+```html
+<input type="number" step="any" />
+```

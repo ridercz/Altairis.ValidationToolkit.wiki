@@ -1,3 +1,5 @@
 ## Template result
 
-    <input type="file" multiple="multiple" />
+```html
+<input type="file" multiple="multiple" />
+```

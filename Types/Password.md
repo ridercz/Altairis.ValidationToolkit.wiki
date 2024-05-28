@@ -1,3 +1,5 @@
 ## Template result
 
-    <input type="password" />
+```html
+<input type="password" />
+```

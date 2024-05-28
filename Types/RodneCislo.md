@@ -2,11 +2,15 @@ Validates if a given string is valid rodné číslo ("birth number" the personal
 
 ## Attribute
 
-    [RodneCislo]
+```c#
+[RodneCislo]
+```
 
 ## Template result
 
-    <input type="text" class="rodne-cislo" />
+```html
+<input type="text" class="rodne-cislo" />
+```
 
 ## Notes
 

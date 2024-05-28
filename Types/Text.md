@@ -1,3 +1,5 @@
 ## Template result
 
-    <input type="text" />
+```html
+<input type="text" />
+```

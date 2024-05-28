@@ -1,22 +1,26 @@
 ## Attribute
 
-    [Select]
-    [Select(ListPropertyName = "Name")]
+```c#
+[Select]
+[Select(ListPropertyName = "Name")]
+```
 
 ## Template result
 
-    <select>
-        <option value="...">...</option>
-        <option value="...">...</option>
-        ...
-        <option value="...">...</option>
-    </select>
+```html
+<select>
+    <option value="...">...</option>
+    <option value="...">...</option>
+    ...
+    <option value="...">...</option>
+</select>
+```
 
 ## Notes
 
 This attribute expects additional property of type `IEnumerable<SelectListItem>`, containing the options. Unless specified otherwise with `ListPropertyName`, the list property name should be name of the original property with `List` suffix added, ie. `CategoryList` for `Category`.
 
-```csharp
+```c#
 [Select]
 public int Category { get; set; }
 

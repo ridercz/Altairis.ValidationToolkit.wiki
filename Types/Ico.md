@@ -2,8 +2,12 @@ Validates if given string is valid IČO (*identification number of person*, the 
 
 ## Attribute
 
-    [Ico]
+```c#
+[Ico]
+```
 
 ## Template result
 
-    <input type="text" class="ico" />
+```html
+<input type="text" class="ico" />
+```

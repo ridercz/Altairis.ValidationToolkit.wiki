@@ -1,3 +1,5 @@
 ## Template result
 
-    <textarea class="html"></textarea>
+```html
+<textarea class="html"></textarea>
+```
