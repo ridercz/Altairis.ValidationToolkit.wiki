@@ -49,4 +49,14 @@ Name                                         | Attribute | Template | Notes
 [`Upload`](Upload)                           | -         | yes      |
 [`Url`](Url)                                 | -         | yes      | `[DataType(DataType.Url)]`
 [`YearOffset`](YearOffset)                   | yes       | -        |
-     
+
+## Configuration validator
+
+Since version 4.2.0 the library contains `RecursiveConfigurationOptionsValidator` class, which is intended for recursive validation of .NET app configuration.
+
+To use it, put the following code to `Program.cs`:
+
+```csharp
+builder.Services.AddOptionsWithValidateOnStart<AppSettings>().Bind(builder.Configuration);
+builder.Services.AddSingleton<IValidateOptions<AppSettings>>(sp => new RecursiveConfigurationOptionsValidator<AppSettings>());
+```
